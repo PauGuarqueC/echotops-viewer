@@ -1,1 +1,1 @@
-{"final_utc":"2026-12-17T21:40:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[{"enganxada_min":125,"classe_max":7,"mm_mitjana":28,"mm_max":50,"dist_costa_km":0,"mar":false,"nivell":2,"nom":"Atenci\u00f3","lat":43.0386,"lon":2.7973,"area_km2":242,"mm_h_ara":9.8,"bbox":[[42.929,2.5904],[43.109,3.0]]}]}
+{"final_utc":"2026-12-17T21:45:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[]}
