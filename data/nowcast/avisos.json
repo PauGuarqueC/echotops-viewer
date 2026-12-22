@@ -1,1 +1,1 @@
-{"final_utc":"2026-12-22T09:25:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[{"enganxada_min":30,"classe_max":8,"mm_mitjana":3,"mm_max":12,"dist_costa_km":152,"mar":true,"nivell":1,"nom":"Vigil\u00e0ncia","lat":40.3341,"lon":3.5493,"area_km2":96,"mm_h_ara":11.8,"bbox":[[40.292,3.4578],[40.382,3.6506]]}]}
+{"final_utc":"2026-12-22T09:30:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[]}
