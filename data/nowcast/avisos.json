@@ -1,1 +1,1 @@
-{"final_utc":"2027-01-01T18:40:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[]}
+{"final_utc":"2027-01-01T18:45:00Z","bounds":[[40.292,-0.3012],[43.109,3.80723]],"parametres":{"llindar_classe":6,"min_area_km2":83,"dist_costa_km":20},"cel_les":[{"enganxada_min":135,"classe_max":10,"mm_mitjana":96,"mm_max":179,"dist_costa_km":93,"mar":true,"nivell":3,"nom":"Alerta","lat":40.6287,"lon":2.9668,"area_km2":110,"mm_h_ara":48.5,"bbox":[[40.49,2.9036],[40.751,3.0361]]}]}
